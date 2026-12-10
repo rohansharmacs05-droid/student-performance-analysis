@@ -1,0 +1,25 @@
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local SQLite database
+database/*.db
+database/*.sqlite*
+
+# IDE & Editor files
+.vscode/
+.idea/
+*.swp
+
+# Backups & archives
+app_backup.py
+*.zip
+.student.zip_old
+.DS_Store
+Thumbs.db

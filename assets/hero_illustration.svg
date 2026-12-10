@@ -1,0 +1,125 @@
+<svg width="600" height="480" viewBox="0 0 600 480" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="100" y1="50" x2="500" y2="430" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EBF3FD"/>
+      <stop offset="60%" stop-color="#F6F9FE"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="laptopGrad" x1="0" y1="0" x2="240" y2="160" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="blueGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5588D1"/>
+      <stop offset="100%" stop-color="#3B69AB"/>
+    </linearGradient>
+    <linearGradient id="orangeGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFB733"/>
+      <stop offset="100%" stop-color="#F5A623"/>
+    </linearGradient>
+    <filter id="shadow1" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#4778BD" flood-opacity="0.18"/>
+    </filter>
+    <filter id="cardShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000000" flood-opacity="0.10"/>
+    </filter>
+  </defs>
+
+  <!-- Soft Ambient Glow Circle -->
+  <circle cx="300" cy="240" r="210" fill="url(#bgGrad)"/>
+  <circle cx="460" cy="110" r="32" fill="#F5A623" fill-opacity="0.14"/>
+  <circle cx="110" cy="350" r="48" fill="#4778BD" fill-opacity="0.09"/>
+
+  <!-- Decorative Matrix Dots -->
+  <circle cx="130" cy="110" r="3.5" fill="#4778BD" fill-opacity="0.35"/>
+  <circle cx="155" cy="110" r="3.5" fill="#4778BD" fill-opacity="0.35"/>
+  <circle cx="180" cy="110" r="3.5" fill="#4778BD" fill-opacity="0.35"/>
+  <circle cx="130" cy="135" r="3.5" fill="#4778BD" fill-opacity="0.35"/>
+  <circle cx="155" cy="135" r="3.5" fill="#4778BD" fill-opacity="0.35"/>
+  <circle cx="180" cy="135" r="3.5" fill="#4778BD" fill-opacity="0.35"/>
+
+  <!-- Stack of Books (Bottom Platform) -->
+  <g id="bookStack" transform="translate(170, 265)">
+    <!-- Book 1 (Bottom - Blue) -->
+    <rect x="0" y="60" width="260" height="28" rx="6" fill="#3B69AB"/>
+    <rect x="18" y="63" width="238" height="22" rx="3" fill="#EEF4FC"/>
+    <rect x="0" y="60" width="24" height="28" rx="5" fill="#2C5282"/>
+
+    <!-- Book 2 (Middle - Orange) -->
+    <rect x="12" y="30" width="242" height="26" rx="6" fill="url(#orangeGrad)"/>
+    <rect x="28" y="33" width="222" height="20" rx="3" fill="#FFFBF2"/>
+    <rect x="12" y="30" width="22" height="26" rx="5" fill="#D98A10"/>
+
+    <!-- Book 3 (Top - Slate Blue) -->
+    <rect x="26" y="2" width="220" height="24" rx="5" fill="#4778BD"/>
+    <rect x="42" y="5" width="200" height="18" rx="3" fill="#FFFFFF"/>
+    <rect x="26" y="2" width="20" height="24" rx="4" fill="#315A94"/>
+    <rect x="135" y="8" width="55" height="12" rx="3" fill="#F5A623"/>
+  </g>
+
+  <!-- Laptop Display & Machine Learning Dashboard -->
+  <g id="laptop" transform="translate(180, 115)" filter="url(#shadow1)">
+    <!-- Screen Outer Bezel -->
+    <rect x="0" y="0" width="240" height="160" rx="12" fill="url(#laptopGrad)" stroke="#CBD5E1" stroke-width="3.5"/>
+    
+    <!-- Screen Inner Display -->
+    <rect x="9" y="9" width="222" height="142" rx="8" fill="#FFFFFF"/>
+    
+    <!-- Window Bar -->
+    <rect x="18" y="16" width="204" height="20" rx="5" fill="#F8FAFC"/>
+    <circle cx="30" cy="26" r="3.5" fill="#EF4444"/>
+    <circle cx="42" cy="26" r="3.5" fill="#F59E0B"/>
+    <circle cx="54" cy="26" r="3.5" fill="#10B981"/>
+    
+    <!-- Mini Bar Chart on Laptop -->
+    <rect x="28" y="98" width="20" height="36" rx="3" fill="#4778BD"/>
+    <rect x="56" y="78" width="20" height="56" rx="3" fill="#F5A623"/>
+    <rect x="84" y="60" width="20" height="74" rx="3" fill="#4778BD"/>
+    <rect x="112" y="48" width="20" height="86" rx="3" fill="#10B981"/>
+
+    <!-- Analytics Line Curve -->
+    <path d="M 32 94 Q 70 65, 96 52 T 180 40" stroke="#F5A623" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    <circle cx="180" cy="40" r="5" fill="#F5A623"/>
+    <circle cx="96" cy="52" r="4" fill="#4778BD"/>
+
+    <!-- Laptop Base Keyboard Platform -->
+    <path d="M -30 160 L 270 160 L 252 176 L -12 176 Z" fill="#94A3B8"/>
+    <rect x="95" y="163" width="50" height="4" rx="2" fill="#64748B"/>
+  </g>
+
+  <!-- Graduation Cap (Mortarboard) -->
+  <g id="mortarboard" transform="translate(340, 48)" filter="url(#cardShadow)">
+    <!-- Top Cap Diamond -->
+    <path d="M 95 0 L 190 34 L 95 68 L 0 34 Z" fill="#2C3E50"/>
+    <!-- Lower Cap Headband -->
+    <path d="M 45 42 Q 95 76, 145 42 L 145 62 Q 95 92, 45 62 Z" fill="#1A252F"/>
+    <!-- Button Top -->
+    <ellipse cx="95" cy="34" rx="7" ry="4" fill="#F5A623"/>
+    <!-- Golden Tassel Ribbon -->
+    <path d="M 95 34 Q 155 42, 172 78" stroke="#F5A623" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    <rect x="168" y="76" width="9" height="18" rx="2.5" fill="#F5A623"/>
+  </g>
+
+  <!-- Floating Badge: Top Grade A+ -->
+  <g id="badgeGrade" transform="translate(70, 160)" filter="url(#cardShadow)">
+    <rect x="0" y="0" width="135" height="60" rx="16" fill="#FFFFFF" stroke="#D3E2F8" stroke-width="1.8"/>
+    <circle cx="32" cy="30" r="18" fill="url(#blueGrad)"/>
+    <text x="32" y="36" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="800" font-size="14" fill="#FFFFFF" text-anchor="middle">A+</text>
+    <text x="58" y="27" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="700" font-size="13" fill="#1F2937">Predicted</text>
+    <text x="58" y="44" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="700" font-size="12" fill="#4778BD">18.5 / 20</text>
+  </g>
+
+  <!-- Floating Badge: Target Benchmark -->
+  <g id="badgeTarget" transform="translate(415, 230)" filter="url(#cardShadow)">
+    <rect x="0" y="0" width="145" height="56" rx="16" fill="#FFFFFF" stroke="#FDE5B9" stroke-width="1.8"/>
+    <circle cx="28" cy="28" r="16" fill="url(#orangeGrad)"/>
+    <text x="28" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="800" font-size="15" fill="#FFFFFF" text-anchor="middle">🎯</text>
+    <text x="52" y="25" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="700" font-size="12.5" fill="#1F2937">Target: 15+</text>
+    <text x="52" y="42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="800" font-size="11" fill="#10B981">BENCHMARK MET</text>
+  </g>
+
+  <!-- Sparkles & Stars -->
+  <path d="M 490 145 L 494 153 L 502 157 L 494 161 L 490 169 L 486 161 L 478 157 L 486 153 Z" fill="#F5A623"/>
+  <path d="M 135 75 L 138 81 L 144 84 L 138 87 L 135 93 L 132 87 L 126 84 L 132 81 Z" fill="#4778BD"/>
+  <circle cx="480" cy="330" r="5" fill="#10B981" fill-opacity="0.8"/>
+</svg>
